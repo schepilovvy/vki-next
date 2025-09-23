@@ -11,7 +11,7 @@ const Students = (): React.ReactElement => {
     <div className={styles.Groups}>
       {students.map((student: StudentInterface) => (
         <h2 key={student.id}>
-          {student.first_name}
+          {student.first_name} {student.middle_name} {student.last_name}
         </h2>
       ))}
     </div>

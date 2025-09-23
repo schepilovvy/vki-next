@@ -6,7 +6,7 @@ export const getStudentApi = async (): Promise<StudentInterface[]> => {
   console.log('>>>', process.env.NEXT_PUBLIC_API);
   try {
     const response = await fetch(`${process.env.NEXT_PUBLIC_API}students`);
-
+    console.log("response = >", response)
     if (!response.ok) {
       throw new Error(`Ошибка HTTP: ${response.status}${response.statusText}`);
     }
