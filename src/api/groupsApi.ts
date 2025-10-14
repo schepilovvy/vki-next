@@ -1,9 +1,6 @@
 import type GroupInterface from '@/types/GroupInterface';
 
 export const getGroupsApi = async (): Promise<GroupInterface[]> => {
-
-
-  console.log('>>>', process.env.NEXT_PUBLIC_API);
   try {
     const response = await fetch(`${process.env.NEXT_PUBLIC_API}groups`);
 
